@@ -1,0 +1,28 @@
+# ---- 签名密钥：绝对不要提交 ----
+ks.jks
+*.jks
+*.keystore
+*.p12
+
+# ---- 构建中间产物 ----
+build/
+bin/
+out/
+dexout/
+stubout/
+*.class
+*.dex
+*.idsig
+unsigned.apk
+aligned.apk
+base.apk
+
+# ---- 本地工具链（体积大，按需自备，见 README）----
+android.jar
+r8.jar
+toolchain/
+
+# ---- 系统垃圾 ----
+Thumbs.db
+.DS_Store
+desktop.ini
